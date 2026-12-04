@@ -1,0 +1,20 @@
+{
+  "name": "worktrack",
+  "version": "1.0.0",
+  "description": "WorkTrack is a MERN Stack-based web application designed to manage employees, attendance, task assignments and work progress in an organisation. It provides separate dashboards for Admin, Manager and Employee to simplify workforce management and improve productivity.",
+  "license": "ISC",
+  "author": "Minminimithana",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2"
+  }
+}
