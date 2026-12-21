@@ -1,2 +1,4 @@
-node_modules
+node_modules/
+worktrack-frontend/node_modules/
+worktrack-frontend/dist/
 .env
